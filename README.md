@@ -1,6 +1,6 @@
 <p align="center">
   <a href="#-home-assistant"><img src="https://img.shields.io/badge/Home%20Assistant-4-41BDF5?style=flat-square&logo=homeassistant&logoColor=white&labelColor=0B0D12" alt="Home Assistant"></a>
-  <a href="#-stremio-addons"><img src="https://img.shields.io/badge/Stremio%20Addons-2-7B5CD6?style=flat-square&logo=stremio&logoColor=white&labelColor=0B0D12" alt="Stremio add-ons"></a>
+  <a href="#-stremio"><img src="https://img.shields.io/badge/Stremio-3-7B5CD6?style=flat-square&logo=stremio&logoColor=white&labelColor=0B0D12" alt="Stremio"></a>
   <a href="#-apps"><img src="https://img.shields.io/badge/Apps-2-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=0B0D12" alt="Apps"></a>
 </p>
 
@@ -18,7 +18,10 @@
 **[GoogleFindMy-HA](https://github.com/PirateTokenThemeSong/GoogleFindMy-HA)** — Brings Google Find My trackers into Home Assistant.
 <br>![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-41BDF5?style=flat-square&logo=homeassistant&logoColor=white) ![HACS](https://img.shields.io/badge/HACS-41BDF5?style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd%2BUAAAB%2BElEQVR4nL2WMW%2FUQBCFv7kzAiRIRwo60iYS4iIKkKCggJqa5B%2FQ8H8oIpGGAt3fQAIhUVBSpKEERYkggdgTPWtGchaHnIJ9T5pb73pv38zb2VkbgLs%2FB2QNMGFYNLHm3MzmVQw%2BA7YZFz9FmtEcR3syAtFJlyMjrIHf8bIZgbAJDkw%2F7n4FuK7HHBsQHmv%2BMrM%2FGeGLSBp5MR2YsI4158COubv28RNwl3HxGZgpwhVgNTwZU9JVcYlwLTpDS1lCHGuSczPI2iwaCXVwbIpwxvIwE%2BF6dIbeuy5y7XVl6QFwY6SESeTahyJUR7YMWLUEOc9AhIdBODapyyTprajkefAXRemgR5H2nnnTsKtZvHUXbsUfqkW97Rm%2F2VNAjsJ2zexN5e4ifQw85f%2FxEfjeiV5O3QY2gD13363M2kTdD0nfAa8iyr7LOCvSA%2BBtJ1Kd5z0zu%2F%2BXFO73gA%2FAgbhSvkkspjvr20VhuPvXmN8lPAq1JoVzK%2FHcjpf7NY3r6qIIdVmXmCiCrMk63mZWu%2FuZL4iS0M2s0SS1PZFZvueSqIq%2BNrRN4ahAJTTetkMRHkuGf1xVKdf%2BEIQ1cMfdH8YG98mW4486hSLtPJmtW1SS8FrI9CTsMtCh74OSr60yXcLXwJfwZJGaKm9zH%2FPq%2BVHMyYj18fQSeK%2FOKWQ0v2UjqwHtAAAAAElFTkSuQmCC&logoColor=white) ![reverse engineered](https://img.shields.io/badge/reverse%20engineered-2EA043?style=flat-square&logo=wireshark&logoColor=white) ![fork](https://img.shields.io/badge/fork-6E7681?style=flat-square&logo=git&logoColor=white)
 
-## 🎬 Stremio Addons
+## 🎬 Stremio
+
+**[stremio-nuvio-sync](https://github.com/PirateTokenThemeSong/stremio-nuvio-sync)** — Keeps a Nuvio account and any number of Stremio accounts in sync: add-ons, library, continue watching and watched history.
+<br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Stremio](https://img.shields.io/badge/Stremio-7B5CD6?style=flat-square&logo=stremio&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **[rojadirecta-stremio](https://github.com/PirateTokenThemeSong/rojadirecta-stremio)** — Adds live football streams to Stremio.
 <br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Stremio](https://img.shields.io/badge/Stremio-7B5CD6?style=flat-square&logo=stremio&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![reverse engineered](https://img.shields.io/badge/reverse%20engineered-2EA043?style=flat-square&logo=wireshark&logoColor=white)
