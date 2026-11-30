@@ -20,7 +20,7 @@
 
 ## 🎬 Stremio
 
-**[stremio-nuvio-sync](https://github.com/PirateTokenThemeSong/stremio-nuvio-sync)** — Keeps a Nuvio account and any number of Stremio accounts in sync: add-ons, library, continue watching and watched history.
+**[stremio-nuvio-sync](https://github.com/PirateTokenThemeSong/stremio-nuvio-sync)** — Sync addons between Nuvio and Stremio accounts.
 <br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Stremio](https://img.shields.io/badge/Stremio-7B5CD6?style=flat-square&logo=stremio&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **[rojadirecta-stremio](https://github.com/PirateTokenThemeSong/rojadirecta-stremio)** — Adds live football streams to Stremio.
